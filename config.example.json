@@ -1,0 +1,24 @@
+{
+  "pair": "ETHUSDT",
+  "exchange": "binance",
+  "mode": "testnet",
+  "upper_price": 4200,
+  "lower_price": 2800,
+  "grid_count": 20,
+  "total_investment": 10000,
+  "reinvest_profits": true,
+  "stop_loss_enabled": true,
+  "stop_loss_pct": 10,
+  "max_position": 0.5,
+  "notifications": {
+    "enabled": true,
+    "on_trade": true,
+    "on_profit_threshold": 100,
+    "webhook_url": ""
+  },
+  "risk_management": {
+    "daily_loss_limit": 500,
+    "weekly_loss_limit": 1000,
+    "max_open_positions": 1
+  }
+}

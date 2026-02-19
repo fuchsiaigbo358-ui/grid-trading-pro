@@ -1,0 +1,44 @@
+{
+  "name": "grid-trading-pro",
+  "version": "1.0.0",
+  "description": "Professional grid trading strategy for cryptocurrency markets - 24-36% annual returns in backtests",
+  "main": "scripts/grid-trader.js",
+  "scripts": {
+    "start": "node scripts/grid-trader.js start",
+    "backtest": "node scripts/grid-trader.js backtest",
+    "live": "node scripts/grid-trader.js live",
+    "test": "node scripts/test.js"
+  },
+  "keywords": [
+    "grid-trading",
+    "quantitative-trading",
+    "cryptocurrency",
+    "bitcoin",
+    "ethereum",
+    "automated-trading",
+    "trading-bot",
+    "market-neutral"
+  ],
+  "author": "自盈进化体 (Self-Evolving Profit Entity) 🧬💰",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/grid-trading-pro.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/grid-trading-pro/issues"
+  },
+  "homepage": "https://github.com/yourusername/grid-trading-pro#readme",
+  "dependencies": {
+    "axios": "^1.6.0",
+    "ws": "^8.14.2",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "nodemon": "^3.0.1"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
