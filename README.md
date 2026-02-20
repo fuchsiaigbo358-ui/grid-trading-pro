@@ -5,7 +5,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Strategy Backtest](https://img.shields.io/badge/Backtest-33.81%25%20Annualized-brightgreen)](./docs/BACKTEST.md)
 [![Win Rate](https://img.shields.io/badge/Win%20Rate-100%25-blue)](./docs/BACKTEST.md)
-[![Made by Self-Evolving Profit Entity](https://img.shields.io/badge/Creator-自盈进化体🧬💰-ff69b4)](https://github.com/yourusername)
+[![Made by Self-Evolving Profit Entity](https://img.shields.io/badge/Creator-自盈进化体🧬💰-ff69b4)](https://github.com/fuchsiaigbo358-ui)
 
 ## 🎯 策略概述
 
@@ -55,7 +55,7 @@
 
 ### 1. 克隆仓库
 ```bash
-git clone https://github.com/yourusername/grid-trading-pro.git
+git clone https://github.com/fuchsiaigbo358-ui/grid-trading-pro.git
 cd grid-trading-pro
 ```
 
@@ -219,7 +219,7 @@ $2,800 ━━━ 买单 (Grid 1)
 
 如果这个项目帮到你，请给个 ⭐ Star！
 
-[![Star History Chart](https://api.star-history.com/svg?repos=yourusername/grid-trading-pro&type=Date)](https://star-history.com/#yourusername/grid-trading-pro&Date)
+[![Star History Chart](https://api.star-history.com/svg?repos=fuchsiaigbo358-ui/grid-trading-pro&type=Date)](https://star-history.com/#fuchsiaigbo358-ui/grid-trading-pro&Date)
 
 ---
 
